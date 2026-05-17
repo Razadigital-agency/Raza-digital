@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* NAV */
+nav {
+    background-color: #000000;
+    border-bottom: 2px solid #FFD700;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #FFD700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #FFD700;
+}
+
+/* HERO */
+.hero {
+    background-color: #0a0a0a;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 2px solid #FFD700;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    color: #FFD700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #cccccc;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    background-color: #FFD700;
+    color: #000000;
+    padding: 15px 40px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+    display: inline-block;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 40px;
+    background-color: #111111;
+    border-bottom: 2px solid #FFD700;
+    text-align: center;
+}
+
+.stat h2 {
+    font-size: 48px;
+    color: #FFD700;
+    margin-bottom: 10px;
+}
+
+.stat p {
+    font-size: 14px;
+    color: #aaaaaa;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* SERVICES */
+.services {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 36px;
+    color: #FFD700;
+    margin-bottom: 50px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background-color: #111111;
+    border: 1px solid #FFD700;
+    padding: 40px 30px;
+    text-align: left;
+    transition: background-color 0.3s;
+}
+
+.service-card:hover {
+    background-color: #1a1a00;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    color: #FFD700;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.service-card p {
+    font-size: 14px;
+    color: #aaaaaa;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 60px;
+    background-color: #111111;
+    border-top: 2px solid #FFD700;
+    border-bottom: 2px solid #FFD700;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    color: #FFD700;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.about p {
+    font-size: 16px;
+    color: #cccccc;
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+    line-height: 1.9;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.testimonials h2 {
+    font-size: 36px;
+    color: #FFD700;
+    margin-bottom: 50px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    background-color: #111111;
+    border-left: 4px solid #FFD700;
+    padding: 40px 30px;
+    text-align: left;
+}
+
+.testimonial-card p {
+    font-size: 15px;
+    color: #cccccc;
+    line-height: 1.8;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.testimonial-card h4 {
+    color: #FFD700;
+    font-size: 14px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 60px;
+    background-color: #111111;
+    border-top: 2px solid #FFD700;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 36px;
+    color: #FFD700;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.contact p {
+    font-size: 16px;
+    color: #cccccc;
+    margin-bottom: 40px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #000000;
+    border-top: 2px solid #FFD700;
+    text-align: center;
+    padding: 30px;
+    color: #555555;
+    font-size: 13px;
+    letter-spacing: 1px;
+}

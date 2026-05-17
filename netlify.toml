@@ -1,0 +1,23 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Prevent your site from being embedded in iframes (clickjacking protection)
+    X-Frame-Options = "DENY"
+
+    # Prevent browsers from guessing file types (MIME sniffing protection)
+    X-Content-Type-Options = "nosniff"
+
+    # Control how much referrer info is sent when clicking links
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+    # Restrict browser features (camera, mic, location, etc.)
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=()"
+
+    # Force HTTPS for 1 year once live (do not enable until site is on HTTPS/Netlify)
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+
+    # Tight Content Security Policy — no inline scripts, only local styles/images
+    Content-Security-Policy = "default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; form-action 'self'; base-uri 'self'; frame-ancestors 'none'; upgrade-insecure-requests;"
